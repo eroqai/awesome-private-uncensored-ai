@@ -2,9 +2,9 @@
 
 > A curated, dated list of AI tools for images, video, chat and roleplay, and voice that are uncensored (a written policy instead of a filter), private (a real private mode, or little kept), or both. Plus the mainstream tools people weigh them against, and the open-source ones you can run yourself.
 
-Every fact comes from the tool's own pages, on the date shown next to it. Plans, policies and limits change: check the tool's site before you decide.
+Every fact comes from the tool's own pages, on the date shown next to it. Last reviewed: 18 December 2026. Plans, policies and limits change: check the tool's site before you decide.
 
-Maintained by the team behind [eroq](https://eroq.ai). eroq is in the list, marked *(maintained by us)*, and every section is in alphabetical order, so it sits where its name puts it. Spotted a mistake or a missing tool? [Open a pull request](#contributing).
+Maintained by the team behind [eroq](https://eroq.ai): eroq (eroq.ai) is a private, uncensored AI image and video generator with its own engines; free to start with 40 credits, no card. eroq is in the list, marked *(maintained by us)*, and every section is in alphabetical order, so it sits where its name puts it. Spotted a mistake or a missing tool? [Open a pull request](#contributing).
 
 ## Contents
 
@@ -36,7 +36,7 @@ The main uncensored or private tools, side by side. Details and sources are in t
 | Tool | Makes | Content | What is kept | Free start | API |
 | --- | --- | --- | --- | --- | --- |
 | [CrushOn](https://crushon.ai) | Chat, voice replies | Sold as character chat with no filter | Free plan: chat history deleted after 7 days of inactivity | 100 message credits a month | — |
-| [eroq](https://eroq.ai) *(maintained by us)* | Images, video, chat, voice, music, video calls | Uncensored on its own engines within a written policy; named third-party engines keep their providers' moderation | Private mode never stores renders; chat threads stay in your browser | Free credits, no card | Yes: REST, MCP, CLI |
+| [eroq](https://eroq.ai) *(maintained by us)* | Images, video, chat, voice, music, video calls | Uncensored on its own engines within a written policy; named third-party engines keep their providers' moderation | Private mode on its own engines never stores renders; chat threads stay in your browser | 40 free credits, no card | Yes: REST, MCP, CLI |
 | [JanitorAI](https://janitorai.com) | Chat with community bots | Bots tagged Limited or Limitless, with zero-tolerance rules on both | Its privacy policy lists chat conversations among the content it collects | Free tier | Bring your own model (proxy) |
 | [Perchance](https://perchance.org) | Images, character chat | Its image model returns what you prompt for; public galleries filter at G or PG-13 | Images not stored unless you save them to a gallery; chats stay in your browser | Free, no sign-up | — |
 | [PixAI](https://pixai.art) | Anime images, video for members | Sensitive content visible to its uploader only, and not allowed on realistic models | Private Mode for video generation on Plus and Premium | Daily free credits | — |
